@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<h1 align="center">🐝 Choose Your Side: Red ⚔️ / Blue 🛡️</h1>
+<h1 align="center"> Choose  Side: Red ⚔️ / Blue 🛡️</h1>
 
 <p align="center">
   <strong>Offensive Security & Defensive Engineering</strong><br/>
@@ -51,8 +51,8 @@ Security engineer passionate about both sides of the kill chain: **offensive tra
 
 ### 🧰 Tech
 **Red:** Python, C#, Go, C2 frameworks, tradecraft research  
-**Blue:** KQL/Sigma, eBPF/ETW, Sysmon/OSQuery, Suricata, Zeek  
-**Cloud/SIEM:** Sentinel, ELK/Elastic, Splunk, LimaCharlie  
+**Blue:** KQL/Sigma, Sysmon/OSQuery, Suricata, Zeek  
+**Cloud/SIEM:** Sentinel, ELK/Elastic, Splunk
 
 ---
 
