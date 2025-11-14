@@ -56,7 +56,7 @@
 
   <!-- Username / tagline (MODIFICĂ) -->
   <text x="600" y="250" text-anchor="middle" font-family="monospace" font-size="18" fill="#e5e7eb">
-    github.com/Razvan9925 · blue  red team playground
+    github.com/Razvan9925 · blue/red team playground
   </text>
 </svg>
 
