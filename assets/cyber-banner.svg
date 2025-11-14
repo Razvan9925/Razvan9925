@@ -1,84 +1,62 @@
-<p align="center">
-  <img src="assets/cyber-banner.svg" alt="Blue Team vs Red Team Cybersecurity Banner" />
-</p>
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
 
-<h1 align="center">👋 Hey, I'm Razvan9925</h1>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#1f0008"/>
+    </linearGradient>
 
-<p align="center">
-  <b>Security enthusiast · Blue & Red Team explorer · Always breaking & fixing things</b>
-</p>
+    
+    <pattern id="binary" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <text x="5" y="15" font-family="monospace" font-size="14" fill="#22d3ee" opacity="0.5">01</text>
+      <text x="5" y="32" font-family="monospace" font-size="14" fill="#f97373" opacity="0.5">10</text>
+    </pattern>
 
----
+   
+    <linearGradient id="scanLine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(148, 163, 184, 0)" />
+      <stop offset="50%" stop-color="rgba(148, 163, 184, 0.5)" />
+      <stop offset="100%" stop-color="rgba(148, 163, 184, 0)" />
+    </linearGradient>
+  </defs>
 
-## 🛰️ About me
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bg)" />
 
-- 🛡️ Focus: <b>Defensive (Blue)</b> & <b>Offensive (Red)</b> security
-- 💻 Interesat de: SIEM, SOC, threat hunting, malware analysis, web exploitation, AD attacks
-- 📚 Învăț constant din laboratoare practice (TryHackMe, HackTheBox, homelab etc.)
-- 🎯 Obiectiv: să înțeleg ambele perspective – attacker & defender
-
----
-
-## 🧩 Tech stack – Blue vs Red
-
-<table>
-  <tr>
-    <th>🔵 Blue Team</th>
-    <th>🔴 Red Team</th>
-  </tr>
-  <tr>
-    <td>
-
-- SIEM (Splunk, Elastic, Wazuh)
-- Log analysis & correlation
-- Incident response basics
-- Windows & Linux hardening
-- Network monitoring (Zeek, Suricata)
-- Alert tuning & detection rules
-
-    </td>
-    <td>
-
-- Web app hacking (OWASP Top 10)
-- Basic network exploitation
-- Password attacks & cracking
-- Enumeration & privilege escalation
-- Scripting: Python / Bash / PowerShell
-- CTF challenges & labs practice
-
-    </td>
-  </tr>
-</table>
-
----
-
-## ⚙️ Tools I use
-
-<p>
-  <img src="https://img.shields.io/badge/OS-Parrot%20OS-informational?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OS-Kali%20Linux-informational?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Editor-VS%20Code-informational?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Tools-Burp%20Suite-informational?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Tools-Wireshark-informational?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Tools-Nmap-informational?style=for-the-badge" />
-</p>
-
----
-
-## 📡 Current focus
-
-
-[+] Learning:    blue team fundamentals, detection engineering
-[+] Practicing:  web exploitation, privilege escalation
-[+] Building:    small labs & automation scripts
-[-] Ignoring:    comfort zone
-
-
-
-
-<svg width="400" height="12" viewBox="0 0 400 12" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0" y="5" width="400" height="2" fill="#1f2937" />
-  <rect x="-80" y="3" width="80" height="6" fill="#22c55e">
-    <animate attributeName="x" from="-80" to="400" dur="2s" repeatCount="indefinite" />
+  <!-- Binary rain -->
+  <rect width="1200" height="300" fill="url(#binary)" opacity="0.15">
+    <animate attributeName="y" from="0" to="40" dur="2s" repeatCount="indefinite" />
   </rect>
+
+  <!-- Vertical split line -->
+  <line x1="600" y1="40" x2="600" y2="260" stroke="#64748b" stroke-width="2" stroke-dasharray="6 6" opacity="0.7" />
+
+  <!-- Blue Team text -->
+  <text x="280" y="120" text-anchor="middle" font-family="monospace" font-size="34" fill="#e5f5ff">
+    BLUE TEAM
+  </text>
+  <text x="280" y="160" text-anchor="middle" font-family="monospace" font-size="16" fill="#38bdf8">
+    defense · monitoring · hardening
+  </text>
+
+  <!-- Red Team text -->
+  <text x="920" y="120" text-anchor="middle" font-family="monospace" font-size="34" fill="#fee2e2">
+    RED TEAM
+  </text>
+  <text x="920" y="160" text-anchor="middle" font-family="monospace" font-size="16" fill="#fb7185">
+    offense · exploitation · evasion
+  </text>
+
+  <!-- Scan line animation -->
+  <rect x="120" y="60" width="960" height="180" fill="url(#scanLine)" opacity="0.0">
+    <animate attributeName="y" from="60" to="120" dur="1.5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;0.7;0" dur="1.5s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Username / tagline (MODIFICĂ) -->
+  <text x="600" y="250" text-anchor="middle" font-family="monospace" font-size="18" fill="#e5e7eb">
+    github.com/Razvan9925 · blue & red team playground
+  </text>
 </svg>
+
