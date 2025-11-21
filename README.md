@@ -49,7 +49,7 @@ If you’d like to collaborate or discuss a technical project:
 - DM via GitHub or open a discussion on a repo
 
 <sub>⚠️ Educational content only. You are responsible for lawful use. </sub>
-```
+
 
 
 
