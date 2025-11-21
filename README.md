@@ -9,57 +9,41 @@
   <img src="assets/scan-bar.svg" alt="Cyber scan line" />
 </p>
 
-<p align="center">
-  <strong>Offensive Security & Defensive Engineering</strong><br/>
-  Threat-driven, detection-focused, and hands-on with adversary emulation.
-</p>
+# 👾 Cybersecurity | Blue Team & Red Team Practitioner
 
-<p align="center">
-  <a href="#-offensive-red">Red Team</a> •
-  <a href="#-defensive-blue">Blue Team</a> •
-  <a href="#-projects">Projects</a> •
-  <a href="#-tech">Tech</a> •
-  <a href="#-contact">Contact</a>
-</p>
+Hi! I’m passionate about cybersecurity, focusing on both defensive and offensive security. I combine threat analysis, investigation, and hunting with hands-on security testing to understand attacks end-to-end and build stronger defenses.
 
----
+## 🔐 Areas of Interest
+- 🛡️ **Blue Team** – Threat Hunting, Incident Response, Log Analysis, SIEM, DFIR  
+- ⚔️ **Red Team** – Penetration Testing, Vulnerability Research, Adversary Emulation  
+- 🧠 **Security Research** – Malware analysis, Exploit techniques  
+- 🧰 **Automation & Scripting** – Python, Bash, PowerShell  
+- ☁️ **Cloud Security** – Azure / AWS / GCP security  
 
-### 🙋‍♂️ About
-Security engineer passionate about both sides of the kill chain: **offensive tradecraft** (initial access → lateral movement → objectives) and **defensive depth** (telemetry, detection engineering, purple teaming). 
+## 🧩 Approach
+I believe in understanding the full attack lifecycle — from initial access to detection, response, and remediation. By combining offensive thinking with defensive strategies, I work toward creating more effective prevention and mitigation capabilities.
 
-- **Red:** adversary emulation, payload/dev tooling, tradecraft notes
-- **Blue:** SOC workflows, detections, threat hunting, DFIR playbooks
+## 🛠️ Tools & Technologies
+- **Blue Team**: Splunk, ELK, Wazuh, Velociraptor, OSQuery  
+- **Red Team**: Burp Suite, Nmap, Metasploit, BloodHound, Cobalt Strike (demo), Impacket  
+- **Reverse Engineering**: Ghidra, Cutter, IDA Free  
+- **Other**: Docker, Git, Wireshark, Sysinternals  
 
+## 📂 Highlighted Projects
+- 🔍 Malware analysis labs & detection engineering  
+- 🌐 Pentesting & enumeration scripts  
+- 🛡️ Detection rules (Sigma, YARA)  
+- 🔧 Custom tools for investigation automation  
 
-> _Principles:_ threat-informed, reproducible, minimal blast radius, “measure twice, cut once.”
-
----
-
-### 🔴 Offensive (Red)
-- Emulation plans mapped to **MITRE ATT&CK**
-- Evasion, OPSEC checklists, payload/dev notes
-- Lab infra-as-code for **initial access** and **lateral movement**
-
-### 🔵 Defensive (Blue)
-- Detection rules (Sigma/KQL), **use-cases**, and dashboards
-- **Threat hunting** notebooks & procedures
-- DFIR cheat sheets and malware triage SOPs
+## 📫 Contact
+If you’d like to collaborate or discuss a technical project:  
+**✉️ Email:** neculairazvansebastian@gmail.com  
+**💼 LinkedIn:**  Razvan Sebastian Neculai
 
 ---
 
-### 🧪 Projects
-- **Adversary-in-the-Loop Lab** — IaC lab to iterate detections against real TTPs
-- **Hunt Packs** — hypothesis-driven hunts + enrichment
-- **Malware Triage** — structured triage/notes + tooling
+*“Attack to understand. Defend to improve.”*
 
-> Explore more in my pinned repos below — split into Red/Blue with labels.
-
----
-
-### 🧰 Tech
-**Red:** Python, C#, Go, C2 frameworks, tradecraft research  
-**Blue:** KQL/Sigma, Sysmon/OSQuery, Suricata, Zeek  
-**Cloud/SIEM:** Sentinel, ELK/Elastic, Splunk
 
 ---
 
