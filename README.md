@@ -1,5 +1,3 @@
-<h1 align="center"> Choose  Side: Red ⚔️ / Blue 🛡️</h1>
-
 
 <p align="center">
   <img src="assets/cyber-banner.svg" alt="Blue Team vs Red Team Cybersecurity Banner" />
